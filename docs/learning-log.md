@@ -19,3 +19,5 @@ Checked Docker on the personal Razer. Engine: unreachable. hello-world: not run.
 WSL reported: "The Windows Subsystem for Linux is not installed. You can install by running 'wsl.exe --install'." This was the result for both `wsl --status` (exit 50) and `wsl --version` (exit 1). More information: https://aka.ms/wslinstall.
 
 CPU virtualization was disabled (`VirtualizationFirmwareEnabled: False`). Docker Desktop reported: "Docker Desktop is unable to start." Its responsive window was titled "Dashboard - Docker Desktop"; no more specific startup error was visible.
+
+Installed WSL, confirmed BIOS virtualization was already enabled, started Docker Desktop, and successfully ran hello-world.
